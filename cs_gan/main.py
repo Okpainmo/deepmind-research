@@ -28,6 +28,8 @@ from cs_gan import gan
 from cs_gan import image_metrics
 from cs_gan import utils
 
+import utils.transport
+import utils.session
 flags.DEFINE_integer(
     'num_training_iterations', 200000,
     'Number of training iterations.')
