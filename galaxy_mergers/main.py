@@ -22,6 +22,8 @@ from absl import logging
 
 from galaxy_mergers import evaluator
 
+import utils.transport
+import utils.session
 flags.DEFINE_string('checkpoint_path', '', 'Path to TF2 checkpoint to eval.')
 flags.DEFINE_string('data_path', '', 'Path to TFRecord(s) with data.')
 flags.DEFINE_string('filter_time_intervals', None,
